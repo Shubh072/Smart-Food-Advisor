@@ -13,7 +13,14 @@ export interface Insight {
     message: string; severity: 'low' | 'medium' | 'high';
 }
 
-export interface Recommendation { food: string; reason: string; calories: number; }
+export interface Recommendation {
+    name: string;
+    description: string;
+    calories: number;
+    protein: number;
+    category?: string;
+    time?: string;
+}
 
 export interface MealItem { food_id: string; quantity_g: number; }
 
